@@ -11,7 +11,7 @@ Molecular recoverability is a property of the evaluated representation and targe
 - how many patients and how much tissue a measurement needs;
 - a Recoverability Record that holds all of this with its provenance, its evidence status and the interpretations it supports.
 
-This repository accompanies the manuscript *Measuring molecular recoverability in pathology foundation models* (Bhadury, Kulkarni and Rao, 2026). The worked example below runs on simulated data; the section [Reproducing the manuscript](#reproducing-the-manuscript) gives the code for every analysis of the paper. The embeddings used in the study are not distributed with this repository.
+This repository accompanies the manuscript *Measuring molecular recoverability in pathology foundation models* (Bhadury, Kulkarni and Rao, 2026), available as a preprint at [arXiv:2612.43722](https://arxiv.org/abs/2612.43722). The worked example below runs on simulated data; the section [Reproducing the manuscript](#reproducing-the-manuscript) gives the code for every analysis of the paper. The embeddings used in the study are not distributed with this repository.
 
 ## Installation
 
